@@ -1,0 +1,30 @@
+{
+  "name": "task-1",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "puppeteer.js",
+  "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint:format": "eslint . && prettier --check .",
+    "lint:format:fix": "eslint . --fix && prettier --write .",
+    "validate": "npm run lint && npm run format:check",
+    "fix-all": "npm run lint:fix && npm run format"
+  },
+  "dependencies": {
+    "puppeteer": "^24.34.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.2",
+    "eslint": "^9.39.2",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.4",
+    "globals": "^16.5.0",
+    "prettier": "^3.7.4"
+  }
+}
